@@ -22,7 +22,7 @@
 1. Open **Settings → Plugins → Add Plugin → Git URL**.
 2. Enter:
    ```text
-   https://github.com/luojiego/winc-wakatime
+   https://github.com/luojiedev/winc-wakatime
    ```
 3. Winc automatically downloads and verifies the prebuilt binary for your OS/CPU (`macos`, `linux`, `windows` × `arm64`, `x64`) into `.winc-bin/`.
 4. Enable **WakaTime** and approve the requested permissions (`file` and `${plugin:dir}/.winc-bin/winc-wakatime`).

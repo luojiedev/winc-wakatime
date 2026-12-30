@@ -36,32 +36,32 @@
     ],
     "binaries": {
       "macos-arm64": {
-        "url": "https://github.com/luojiego/winc-wakatime/releases/download/v0.1.0/winc-wakatime-macos-arm64.zip",
+        "url": "https://github.com/luojiedev/winc-wakatime/releases/download/v0.1.0/winc-wakatime-macos-arm64.zip",
         "sha256": "237b0c06caf82eea6a1792edbd9ea0afa5c8facdb7df190bb2a785622ddf2588",
         "size": 1233647
       },
       "macos-x64": {
-        "url": "https://github.com/luojiego/winc-wakatime/releases/download/v0.1.0/winc-wakatime-macos-x64.zip",
+        "url": "https://github.com/luojiedev/winc-wakatime/releases/download/v0.1.0/winc-wakatime-macos-x64.zip",
         "sha256": "addd7293156c86650c37672e3a02ea914efb7319a1059d267071fc3be91aa4f6",
         "size": 1339008
       },
       "linux-arm64": {
-        "url": "https://github.com/luojiego/winc-wakatime/releases/download/v0.1.0/winc-wakatime-linux-arm64.zip",
+        "url": "https://github.com/luojiedev/winc-wakatime/releases/download/v0.1.0/winc-wakatime-linux-arm64.zip",
         "sha256": "c16928181615b6be7314fd8bd9f6ca7111d2469ad8b051cd7eb88e44b774d679",
         "size": 1217192
       },
       "linux-x64": {
-        "url": "https://github.com/luojiego/winc-wakatime/releases/download/v0.1.0/winc-wakatime-linux-x64.zip",
+        "url": "https://github.com/luojiedev/winc-wakatime/releases/download/v0.1.0/winc-wakatime-linux-x64.zip",
         "sha256": "9df024948a62f268afd920356c6dca2c82974d6eda9db75d0a2085921048ce47",
         "size": 1350289
       },
       "windows-arm64": {
-        "url": "https://github.com/luojiego/winc-wakatime/releases/download/v0.1.0/winc-wakatime-windows-arm64.zip",
+        "url": "https://github.com/luojiedev/winc-wakatime/releases/download/v0.1.0/winc-wakatime-windows-arm64.zip",
         "sha256": "28ea84d6e5c58027a289952615b7b1890375b98e2aed2150e586e8f4f9a3be61",
         "size": 1239230
       },
       "windows-x64": {
-        "url": "https://github.com/luojiego/winc-wakatime/releases/download/v0.1.0/winc-wakatime-windows-x64.zip",
+        "url": "https://github.com/luojiedev/winc-wakatime/releases/download/v0.1.0/winc-wakatime-windows-x64.zip",
         "sha256": "2975ae3292c4ed3ab0bfdfa54a76143b0cf7a1ccf9049aa8b0654825fa889012",
         "size": 1386887
       }
