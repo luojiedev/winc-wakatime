@@ -1,0 +1,15 @@
+{
+  "plugin.name": "WakaTime",
+  "plugin.description": "Automatic time tracking and coding metrics powered by WakaTime.",
+  "requires.wakatime.message": "Install wakatime-cli or set its path in plugin settings to send coding heartbeats.",
+  "setting.apiKey.title": "API Key",
+  "setting.apiKey.description": "Optional WakaTime API key. Leave empty to use the key configured in ~/.wakatime.cfg.",
+  "setting.cliPath.title": "wakatime-cli Path",
+  "setting.cliPath.description": "Optional path to the wakatime-cli executable. Leave empty to auto-detect in ~/.wakatime and PATH.",
+  "setting.statusBar.title": "Show Today's Time in Status Bar",
+  "setting.statusBar.description": "Display today's coding time in the Winc status bar.",
+  "setting.debug.title": "Debug Logging",
+  "setting.debug.description": "Write verbose diagnostic logs to stderr and ~/.wakatime/winc-wakatime.log.",
+  "button.status.title": "WakaTime: Refresh Status",
+  "button.dashboard.title": "WakaTime: Open Dashboard"
+}

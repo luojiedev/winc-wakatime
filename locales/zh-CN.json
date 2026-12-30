@@ -1,0 +1,15 @@
+{
+  "plugin.name": "WakaTime",
+  "plugin.description": "基于 WakaTime 的自动编码时长统计与度量插件。",
+  "requires.wakatime.message": "请安装 wakatime-cli 或在插件设置中指定其路径以上报编码心跳。",
+  "setting.apiKey.title": "API 密钥",
+  "setting.apiKey.description": "可选的 WakaTime API Key。留空时默认使用 ~/.wakatime.cfg 中的配置。",
+  "setting.cliPath.title": "wakatime-cli 路径",
+  "setting.cliPath.description": "可选的 wakatime-cli 可执行文件路径。留空时自动从 ~/.wakatime 和 PATH 查找。",
+  "setting.statusBar.title": "在状态栏显示今日编码时长",
+  "setting.statusBar.description": "在 Winc 状态栏展示今日累计编码时长。",
+  "setting.debug.title": "调试日志",
+  "setting.debug.description": "向 stderr 与 ~/.wakatime/winc-wakatime.log 输出详细调试日志。",
+  "button.status.title": "WakaTime：刷新状态",
+  "button.dashboard.title": "WakaTime：打开仪表盘"
+}
